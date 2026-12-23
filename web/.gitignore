@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+android/.gradle
+android/.idea
+android/local.properties
+android/app/build

@@ -1,0 +1,93 @@
+.app-canvas.reminders-canvas { max-width: none; margin: 0; padding: 0; }
+.reminders-page { height: calc(100svh - 76px); display: flex; flex-direction: column; min-height: 0; }
+.reminders-page > div:first-child { padding: 16px 24px 6px; flex-shrink: 0; }
+.reminders-page > p { padding: 0 24px 14px; margin: 0; border-bottom: 1px solid #303030; flex-shrink: 0; }
+.reminders-workspace { display: grid; grid-template-columns: 280px minmax(0,1fr) 270px; flex: 1; min-height: 0; margin-top: 0; background: #101010; border: 0; border-radius: 0; overflow: hidden; }
+.reminders-contacts, .reminders-chat, .reminders-context { min-width: 0; min-height: 0; }
+.reminders-contacts { display: flex; flex-direction: column; border-right: 1px solid #303030; }
+.reminders-column-head { padding: 18px 18px 12px; }
+.reminders-column-head .input { background: #1b1b1b; }
+.reminders-filters { display: flex; flex-wrap: wrap; gap: 5px; padding: 0 14px 12px; }
+.reminders-filters button { min-height: 36px; padding: 6px 9px; border: 1px solid #363636; border-radius: 18px; font-size: 12px; color: #b5b3ae; }
+.reminders-filters button[aria-pressed='true'] { border-color: #e9b777; background: #30291e; color: #edc99c; }
+.reminders-client-list { overflow: auto; padding: 0 7px 12px; overscroll-behavior: contain; }
+.reminders-client-list li { margin-top: 4px; }
+.reminders-client { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 12px 8px; border: 1px solid transparent; border-radius: 9px; min-height: 68px; }
+.reminders-client:hover { background: #1c1c1c; }
+.reminders-client[aria-pressed='true'] { border-color: #7e633b; background: #26221b; }
+.reminders-avatar { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #30291e; color: #edc99c; font-weight: 600; flex-shrink: 0; }
+.reminders-client-info { min-width: 0; flex: 1; }
+.reminders-client-info strong { display: block; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reminders-client-info > span { display: block; font-size: 12px; color: #b5b3ae; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reminders-pending-dot { width: 6px; height: 6px; background: #e9b777; border-radius: 50%; flex-shrink: 0; }
+.reminders-chat { display: flex; flex-direction: column; }
+.reminders-chat-head { display: flex; align-items: center; gap: 12px; min-height: 78px; padding: 14px 18px; border-bottom: 1px solid #303030; flex-shrink: 0; }
+.reminders-chat-head h2 { font-size: 15px; }
+.reminders-back { display: none; }
+.reminders-history { flex: 1; min-height: 90px; overflow: auto; display: flex; flex-direction: column; gap: 12px; padding: 20px; overscroll-behavior: contain; }
+.reminders-history-caption { font-size: 12px; color: #b5b3ae; text-align: center; }
+.reminders-empty { padding: 18px 12px; color: #b5b3ae; font-size: 13px; line-height: 1.6; }
+.reminders-event { max-width: 92%; align-self: flex-start; background: #202020; padding: 12px 14px; border-radius: 10px; }
+.reminders-preview { margin-top: auto; align-self: flex-end; width: fit-content; max-width: 94%; padding: 14px; background: #30291e; border-radius: 12px 12px 3px 12px; line-height: 1.6; }
+.reminders-preview > p:last-child { color: #f2f2f2; }
+.reminders-composer { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: 10px; padding: 14px 16px; border-top: 1px solid #303030; flex-shrink: 0; }
+.reminders-composer textarea { resize: vertical; min-height: 80px; max-height: 170px; font-size: 14px; background: #1b1b1b; }
+.reminders-composer > p { grid-column: 1 / -1; font-size: 12px; line-height: 1.6; }
+.reminders-composer .btn-primary { white-space: nowrap; padding-inline: 12px; }
+.reminders-context { border-left: 1px solid #303030; overflow: auto; overscroll-behavior: contain; }
+.reminders-side-section { padding: 16px; border-bottom: 1px solid #303030; }
+.reminders-side-section:last-child { border-bottom: 0; }
+.reminders-side-section h2 { margin-bottom: 12px; font-size: 13px; font-weight: 500; color: #b5b3ae; }
+.reminders-appointment { background: #1d1d1d; border-radius: 8px; padding: 12px; }
+.reminders-quick { display: flex; flex-direction: column; gap: 8px; }
+.reminders-quick > button, .reminders-template { min-height: 44px; background: #1d1d1d; border: 1px solid #343434; border-radius: 8px; text-align: left; }
+.reminders-quick > button { padding: 10px 12px; font-size: 13px; }
+.reminders-quick button:hover:not(:disabled) { border-color: #e9b777; }
+.reminders-quick button:disabled { cursor: not-allowed; color: #92918e; }
+.reminders-template { display: flex; }
+.reminders-template > button:first-child { min-width: 0; flex: 1; padding: 10px; text-align: left; font-size: 13px; }
+.reminders-template span, .reminders-template small { display: block; }
+.reminders-template small { margin-top: 3px; font-size: 12px; color: #b5b3ae; }
+.reminders-template-edit { display: grid; place-items: center; min-width: 40px; min-height: 44px; }
+.reminders-stats > div { display: flex; justify-content: space-between; gap: 12px; padding-block: 6px; font-size: 12px; }
+.reminders-stats dt { color: #b5b3ae; }
+.reminders-stats dd { font-weight: 600; font-variant-numeric: tabular-nums; }
+.reminders-context-mobile { display: none; }
+@media (max-width: 1379px) {
+  .reminders-workspace { grid-template-columns: 250px minmax(0,1fr); }
+  .reminders-context { display: none; }
+  .reminders-context-mobile { display: block; flex-shrink: 0; max-height: 42%; overflow: auto; border-bottom: 1px solid #303030; }
+  .reminders-context-mobile summary { cursor: pointer; padding: 12px 16px; font-size: 13px; min-height: 44px; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .reminders-page { height: calc(100svh - 76px - 65px - env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-width: 767px) {
+  .reminders-page { height: calc(100svh - 68px - 65px - env(safe-area-inset-bottom, 0px) - env(safe-area-inset-top, 0px)); }
+  .reminders-page > div:first-child { padding: 12px 16px 6px; }
+  .reminders-page > p { padding: 0 16px 12px; }
+  .reminders-page > div:first-child { gap: 8px; }
+  .reminders-page > div:first-child > div { gap: 6px; }
+  .reminders-page > div:first-child .btn-primary { padding-inline: 10px; }
+  .reminders-workspace { grid-template-columns: minmax(0,1fr); min-height: 0; }
+  .reminders-chat { display: none; }
+  .reminders-chat-open .reminders-contacts { display: none; }
+  .reminders-chat-open .reminders-chat { display: flex; }
+  .reminders-contacts { border-right: 0; }
+  .reminders-column-head { padding: 16px; }
+  .reminders-client-list { padding-inline: 8px; }
+  .reminders-client { min-height: 74px; padding-inline: 12px; }
+  .reminders-client-info strong { font-size: 14px; }
+  .reminders-filters { padding-inline: 16px; }
+  .reminders-filters button { min-height: 44px; padding-inline: 12px; }
+  .reminders-back { display: grid; place-items: center; min-width: 44px; min-height: 44px; }
+  .reminders-chat-head { gap: 9px; padding: 10px; min-height: 74px; }
+  .reminders-chat-head .reminders-avatar { width: 30px; height: 30px; }
+  .reminders-chat-head p { font-size: 12px; }
+  .reminders-history { padding: 14px; }
+  .reminders-preview { max-width: 100%; font-size: 13px; padding: 12px; }
+  .reminders-composer { grid-template-columns: minmax(0,1fr); padding: 10px 16px; gap: 8px; }
+  .reminders-composer textarea { min-height: 64px; max-height: 120px; }
+  .reminders-composer > p { font-size: 11px; }
+  .reminders-composer .btn-primary { width: 100%; }
+}

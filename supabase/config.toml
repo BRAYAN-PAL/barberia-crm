@@ -1,0 +1,5 @@
+[functions.login-equipo]
+verify_jwt = false
+
+[functions.mensajeria-equipo]
+verify_jwt = false

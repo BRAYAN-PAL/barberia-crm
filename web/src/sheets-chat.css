@@ -1,0 +1,78 @@
+.sheets-page .sheets-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sheets-title h1 { font-weight: 600; }
+.sheets-title p { margin-top: 4px; }
+.sheets-title > .flex { align-items: center; }
+.sheets-title .sheets-announcement-button { order: -1; }
+.sheets-sync-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #9b9994; margin-right: 8px; vertical-align: middle; }
+.sheets-is-connected .sheets-sync-dot { background: #9bc29a; }
+.sheets-filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 18px 10px; border-bottom: 1px solid #252525; }
+.sheets-filters button { min-height: 44px; min-width: 44px; padding-inline: 4px; font-size: 12px; color: #aaa8a4; border-bottom: 2px solid transparent; }
+.sheets-filters button[aria-pressed='true'] { color: #f2f2f2; border-bottom-color: #b5b3ae; }
+.sheets-campaign-status { display: flex; align-items: center; gap: 10px; flex-shrink: 0; padding: 10px 24px; background: #1d1d1d; border-bottom: 1px solid #303030; font-size: 12px; }
+.sheets-campaign-status svg { flex-shrink: 0; }
+.announcement-preview { background: #202923; padding: 14px; border-radius: 8px; }
+.announcement-preview p:last-child { margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+.announcement-save summary { min-height: 44px; padding-block: 12px; cursor: pointer; font-size: 13px; }
+.announcement-submit { position: sticky; bottom: 0; z-index: 1; min-height: 48px; border: 1px solid #303030; }
+.sheets-icon { min-width: 44px; padding: 10px; justify-content: center; }
+.sheets-page .sheets-sync { padding-top: 8px; font-size: 12px; color: #b5b3ae; }
+.sheets-workspace { grid-template-columns: 310px minmax(0,1fr); }
+.sheets-setup, .sheets-blank { flex: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 32px; gap: 18px; max-width: 680px; margin-inline: auto; }
+.sheets-setup h2, .sheets-blank h2 { font-size: 22px; font-weight: 600; }
+.sheets-setup p, .sheets-blank p { line-height: 1.7; color: #b5b3ae; }
+.sheets-blank { margin-block: auto; }
+.sheets-error { color: #ffb4ab; background: #302020; padding: 12px 24px !important; }
+.sheets-owner { display: block; color: #aaa8a4; font-size: 11px; margin-top: 3px; }
+.sheets-list-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; font-size: 11px; color: #aaa8a4; }
+.sheets-unread { display: grid; place-items: center; background: #d9fdd3; color: #163521; border-radius: 12px; min-width: 22px; height: 22px; font-size: 12px; font-weight: 600; padding-inline: 5px; }
+.sheets-template-bar { padding: 8px 16px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid #303030; }
+.sheets-template-bar .input { max-width: 340px; font-size: 13px; }
+.sheets-template-bar small { color: #aaa8a4; font-size: 12px; }
+.sheets-history { background: #efeae2; color: #17212a; gap: 8px; padding: 20px 6%; }
+.sheets-history .reminders-history-caption { color: #596268; font-size: 11px; }
+.sheets-message-group { display: flex; flex-direction: column; gap: 8px; }
+.sheets-day { margin: 10px auto; padding: 5px 10px; background: #fff; color: #5b6569; border-radius: 6px; font-size: 11px; }
+.sheets-bubble { width: fit-content; max-width: 82%; padding: 9px 12px 6px; border-radius: 8px; }
+.sheets-bubble > p { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; line-height: 1.6; }
+.sheets-incoming { align-self: flex-start; background: #fff; border-top-left-radius: 2px; }
+.sheets-outgoing { align-self: flex-end; background: #d9fdd3; border-top-right-radius: 2px; }
+.sheets-message-meta { display: flex; gap: 6px; justify-content: flex-end; align-items: center; margin-top: 3px; font-size: 11px; color: #5e6a66; }
+.sheets-message-meta > span { display: inline-flex; }
+.sheets-read { color: #086fa4; }
+.sheets-bubble small { color: #6d5642; font-size: 11px; }
+.sheets-composer { background: #171717; }
+.sheets-composer textarea { min-height: 64px; }
+.sheets-composer .sheets-read { color: #7cd0ff; }
+.sheets-client-link { display: flex; gap: 12px; justify-content: space-between; align-items: center; padding: 10px 16px; border-bottom: 1px solid #303030; flex-shrink: 0; }
+.sheets-client-link > div { min-width: 0; }
+.sheets-client-link p { font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+.sheets-client-link small { display: block; font-size: 11px; color: #aaa8a4; line-height: 1.6; }
+.sheets-client-link .btn-ghost { flex-shrink: 0; font-size: 12px; }
+.sheets-next { margin-top: 6px; color: #edc99c; }
+@media (max-width: 1379px) { .sheets-workspace { grid-template-columns: 270px minmax(0,1fr); } }
+@media (max-width: 767px) {
+  .sheets-workspace { grid-template-columns: minmax(0,1fr); }
+  .sheets-page .sheets-title { align-items: flex-start; }
+  .sheets-title > .flex { flex-wrap: wrap; justify-content: flex-end; gap: 4px; max-width: 168px; }
+  .sheets-title .sheets-announcement-button { flex-basis: 100%; font-size: 12px; min-height: 44px; padding: 8px; }
+  .sheets-title .sheets-announcement-button svg { width: 15px; }
+  .sheets-campaign-status { padding-inline: 16px; }
+  .sheets-filters { padding-inline: 16px; }
+  .sheets-title h1 { font-size: 21px; }
+  .sheets-title > div:first-child { min-width: 130px; }
+  .sheets-title p { font-size: 11px; }
+  .sheets-page .sheets-sync { font-size: 11px; line-height: 1.6; padding-bottom: 8px; }
+  .sheets-template-bar { padding: 8px 16px; }
+  .sheets-template-bar small { display: none; }
+  .sheets-client-link { gap: 8px; padding: 8px 16px; }
+  .sheets-client-link p { font-size: 11px; }
+  .sheets-client-link small { font-size: 11px; }
+  .sheets-client-link .btn-ghost { font-size: 11px; padding: 8px; }
+  .sheets-template-bar .input { max-width: none; }
+  .sheets-history { padding: 12px 16px; }
+  .sheets-bubble { max-width: 90%; }
+  .sheets-composer { grid-template-columns: minmax(0,1fr) auto; align-items: center; }
+  .sheets-composer .btn-primary { width: auto; min-width: 44px; padding: 10px; font-size: 12px; }
+  .sheets-composer > p { font-size: 11px; }
+  .sheets-setup, .sheets-blank { padding: 24px; }
+}

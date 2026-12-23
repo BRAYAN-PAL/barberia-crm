@@ -1,0 +1,179 @@
+:root[data-theme="light"] {
+  --theme-background: 246 247 255;
+  --theme-surface-container-lowest: 255 255 255;
+  --theme-surface-container-low: 255 255 255;
+  --theme-surface-container: 236 239 252;
+  --theme-surface-container-high: 228 232 250;
+  --theme-surface-container-highest: 220 225 246;
+  --theme-outline-variant: 170 179 206;
+  --theme-outline: 95 105 131;
+  --theme-on-surface: 15 23 42;
+  --theme-on-surface-variant: 71 81 107;
+  --theme-primary: 67 56 202;
+  --theme-primary-container: 224 228 255;
+  --theme-on-primary-container: 48 37 165;
+  --theme-primary-fixed: 208 214 255;
+  --theme-error: 163 34 55;
+  --theme-error-container: 255 225 229;
+  --theme-on-error-container: 129 24 43;
+  --theme-surface: 246 247 255;
+}
+
+:root[data-theme="colorful"] {
+  --theme-background: 248 250 252;
+  --theme-surface: 248 250 252;
+  --theme-surface-container-lowest: 255 255 255;
+  --theme-surface-container-low: 255 255 255;
+  --theme-surface-container: 241 245 249;
+  --theme-surface-container-high: 238 242 255;
+  --theme-surface-container-highest: 224 231 255;
+  --theme-outline-variant: 189 200 219;
+  --theme-outline: 94 106 130;
+  --theme-on-surface: 15 23 42;
+  --theme-on-surface-variant: 71 85 105;
+  --theme-primary: 67 56 202;
+  --theme-primary-container: 224 231 255;
+  --theme-on-primary-container: 49 46 129;
+  --theme-primary-fixed: 199 210 254;
+  --theme-error: 159 34 57;
+  --theme-error-container: 255 228 230;
+  --theme-on-error-container: 136 19 55;
+
+  color-scheme: light;
+  --cyber-indigo: #6366f1;
+  --cyber-orange: #f97316;
+}
+
+.theme-option:has(:checked) {
+  outline: 2px solid theme(colors.primary);
+}
+.theme-option input { accent-color: theme(colors.primary); }
+
+:root:not(.dark) body { color-scheme: light; }
+:root:not(.dark) .input { border-color: theme(colors.outline); }
+:root:not(.dark) .input:focus { border-color: theme(colors.primary); }
+:root:not(.dark) .input[aria-invalid='true'] { border-color: theme(colors.error); }
+:root:not(.dark) .btn-primary { background: theme(colors.primary); color: #fff; }
+:root:not(.dark) .btn-primary:hover:not(:disabled) { filter: brightness(.90); }
+
+:root:not(.dark) :is(.app-topbar, .mobile-navigation) {
+  background: theme(colors.surface-container-low);
+  border-color: theme(colors.outline-variant);
+}
+:root:not(.dark) .app-sidebar { border-color: theme(colors.outline-variant); }
+:root:not(.dark) :is(.sidebar-link, .sidebar-group) { color: theme(colors.on-surface-variant); }
+:root:not(.dark) .sidebar-link:hover { background: theme(colors.surface-container-high); }
+:root:not(.dark) :is(.sidebar-link, .mobile-navigation a)[aria-current='page'] {
+  color: theme(colors.on-primary-container);
+  background: theme(colors.primary-container);
+}
+:root:not(.dark) .brand-mark { color: theme(colors.primary); }
+:root:not(.dark) .account-avatar { background: theme(colors.primary-container); color: theme(colors.on-primary-container); }
+
+:root:not(.dark) :is(.metric-strip, .agenda-list, .agenda-schedule, .agenda-hours) { background: theme(colors.surface-container-low); }
+:root:not(.dark) :is(.report-export-menu, .agenda-corner, .agenda-column-heading, .agenda-booking, .agenda-list-row:hover) {
+  background: theme(colors.surface-container-high);
+}
+:root:not(.dark) .agenda-booking:hover { background: theme(colors.surface-container-highest); }
+:root:not(.dark) :is(.metric-cell, .report-export-menu, .summary-data-row, .summary-team-section, .summary-chart-track, .agenda-view-switch, .agenda-day-summary, .agenda-list-row, .agenda-schedule, .agenda-corner, .agenda-column-heading, .agenda-day-column, .agenda-hour-line) {
+  border-color: theme(colors.outline-variant);
+}
+:root:not(.dark) :is(.report-period, .summary-empty, .summary-chart-column, .agenda-view-switch button, .agenda-day-summary, .agenda-corner, .agenda-hours span, th) { color: theme(colors.on-surface-variant); }
+:root:not(.dark) :is(.metric-value, .summary-inline-link, .agenda-day-summary strong, .agenda-booking.text-zinc-300, .agenda-list-row.text-zinc-400) { color: theme(colors.on-surface); }
+:root:not(.dark) .metric-cell:first-child .metric-value { color: theme(colors.primary); }
+:root:not(.dark) .summary-chart-track > div { background: theme(colors.primary); }
+:root:not(.dark) .agenda-view-switch button[aria-pressed='true'] {
+  background: theme(colors.primary-container);
+  color: theme(colors.on-primary-container);
+}
+:root:not(.dark) .agenda-now { border-color: theme(colors.primary); }
+:root:not(.dark) .agenda-now span { color: theme(colors.primary); background: theme(colors.surface-container-low); }
+:root:not(.dark) .agenda-schedule { scrollbar-color: theme(colors.outline) theme(colors.surface-container-low); }
+
+:root:not(.dark) :is(.text-emerald-300, .text-emerald-400) { color: #14633c; }
+:root:not(.dark) .text-yellow-300 { color: #745100; }
+:root:not(.dark) .text-sky-300 { color: #165b85; }
+:root:not(.dark) .text-red-300 { color: #a32237; }
+:root:not(.dark) .text-zinc-300 { color: theme(colors.on-surface-variant); }
+
+:root:not(.dark) .login-shell {
+  --login-muted: theme(colors.on-surface-variant);
+  --login-gold-hover: theme(colors.primary);
+  background: theme(colors.background);
+}
+:root:not(.dark) :is(.login-panel, .login-tools li, .login-input-wrap .input) { background: theme(colors.surface-container-low); }
+:root:not(.dark) .login-brand-icon { background: theme(colors.primary-container); border-color: theme(colors.outline-variant); }
+:root:not(.dark) .login-field label { color: theme(colors.on-surface); }
+:root:not(.dark) .login-help { border-color: theme(colors.outline-variant); }
+
+:root:not(.dark) [data-payment='yape'] { --payment-color: #702688; }
+:root:not(.dark) [data-payment='plin'] { --payment-color: #075d78; }
+:root:not(.dark) [data-payment='efectivo'] { --payment-color: #14633c; }
+:root:not(.dark) .cash-state[data-state='confirmada'] { color: #14633c; }
+:root:not(.dark) .cash-primary.btn-primary { color: #fff; }
+:root:not(.dark) .cash-primary.btn-primary:hover:not(:disabled) { background: theme(colors.primary); }
+
+:root[data-theme='colorful'] body {
+  background: rgb(var(--theme-background));
+  color: rgb(var(--theme-on-surface));
+}
+:root[data-theme='colorful'] :is(.app-sidebar, .app-topbar, .mobile-navigation, .crm-dialog, .card) {
+  background: rgb(var(--theme-surface-container-low));
+  color: rgb(var(--theme-on-surface));
+}
+:root[data-theme='colorful'] :is(.sidebar-link, .mobile-navigation a)[aria-current='page'] {
+  background: rgb(var(--theme-primary));
+  color: #fff;
+}
+:root[data-theme='colorful'] .btn-primary {
+  background: rgb(var(--theme-primary));
+  color: #fff;
+}
+:root[data-theme='colorful'] .btn-primary:hover:not(:disabled) {
+  background: rgb(var(--theme-primary));
+}
+:root[data-theme='colorful'] .btn-ghost { background: rgb(var(--theme-surface-container-high)); }
+:root[data-theme='colorful'] .cash-page,
+:root[data-theme='colorful'] .cash-form {
+  --cash-panel: rgb(var(--theme-surface-container-low));
+  --cash-raised: rgb(var(--theme-surface-container-high));
+  --cash-line: rgb(var(--theme-outline-variant));
+  --cash-text: rgb(var(--theme-on-surface));
+  --cash-muted: rgb(var(--theme-on-surface-variant));
+  --cash-accent: rgb(var(--theme-primary));
+  --cash-red: rgb(var(--theme-error));
+}
+:root[data-theme='colorful'] .cash-payment-options label:has(:checked) {
+  background: rgb(var(--theme-surface-container-high));
+}
+:root[data-theme='colorful'] .cash-state[data-state='confirmada'] {
+  background: #ccfbf1;
+  color: #115e59;
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+:root[data-theme='colorful'] .summary-chart-track > div { background: var(--cyber-indigo); }
+:root[data-theme='colorful'] .cash-metric-net {
+  background: #eef2ff;
+  border-color: var(--cyber-indigo);
+}
+:root[data-theme='colorful'] :is(.cash-metric-net dd, .cash-total span, .cash-payments h2, .metric-cell:first-child .metric-value) {
+  color: #4338ca;
+}
+:root[data-theme='colorful'] .cash-due {
+  background: #fdf2f8;
+  border: 1px solid #f9a8d4;
+  border-radius: 999px;
+  color: #9d174d;
+  padding: 3px 10px;
+}
+:root[data-theme='colorful'] .cash-warning {
+  background: #fff7ed;
+  border-color: var(--cyber-orange);
+  color: #7c2d12;
+}
+:root[data-theme='colorful'] .cash-warning .text-error { color: inherit; }
+
+@media (max-width: 639px) {
+  :root:not(.dark) .login-panel { background: transparent; }
+}
